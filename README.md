@@ -27,7 +27,7 @@
 
 - 🎓 B.Tech Computer Science & Engineering student at **Shri Ramdeobaba College of Engineering and Management**.
 - 💻 Passionate **Full Stack Developer** focused on building scalable, responsive, and user-friendly web applications.
-- 🌱 Currently exploring **Full Stack Development, DevOps, and Machine Learning**.
+- 🌱 Currently exploring **Full Stack Development and Machine Learning**.
 - 🛠️ Love turning ideas into real-world projects and solving complex problems.
 - 🧠 Practicing **Data Structures & Algorithms** to strengthen problem-solving skills.
 - 🤝 Open to collaborating on exciting projects and innovative ideas.
@@ -35,6 +35,14 @@
 ### 🚀 Let's Connect and Build Something Amazing!
 
 - 📫 How to reach me **prachisharnagat06@gmail.com**
+
+# 📊 GitHub Stats
+
+![](https://github-readme-stats-fast.vercel.app/api?username=Prachi-Sharnagat&theme=radical&hide_border=false&include_all_commits=true&count_private=true)
+
+![](https://streak-stats.demolab.com/?user=Prachi-Sharnagat&theme=radical&hide_border=false)
+
+![](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Prachi-Sharnagat&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ## 🔥 Tech Stack
 
