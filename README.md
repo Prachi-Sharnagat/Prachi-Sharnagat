@@ -44,6 +44,25 @@
 
 ![](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Prachi-Sharnagat&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
+
+## 🌟 Open Source Contributions
+
+I'm actively exploring open-source development, contributing to projects, and learning through real-world collaboration.
+
+### 🏅 Neo.mjs Contributor
+
+<a href="https://neomjs.com/badges/prachi-sharnagat-197369441/">
+  <img src="https://neomjs.com/badges/prachi-sharnagat-197369441/card.svg" alt="Neo.mjs Contributor Card"/>
+</a>
+
+<a href="https://neomjs.com/badges/prachi-sharnagat-197369441/">
+  <img src="https://neomjs.com/badges/prachi-sharnagat-197369441/plate.svg" alt="Neo.mjs Contributor Plate"/>
+</a>
+
+<a href="https://neomjs.com/badges/prachi-sharnagat-197369441/">
+  <img src="https://neomjs.com/badges/prachi-sharnagat-197369441/medal.svg" alt="Neo.mjs Contributor Medal"/>
+</a>
+
 ## 🔥 Tech Stack
 
 ### 💻 Languages
